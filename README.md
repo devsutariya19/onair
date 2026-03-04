@@ -2,7 +2,7 @@
 
 A real-time, remote timer application designed for managing live events, presentations, and workshops. OnAir provides a host with a comprehensive control center to manage an agenda, while client devices display a clean, synchronized timer view.
 
-### [OnAir Timer](https://onair-0tg9.onrender.com/)
+### [OnAir Timer](https://onair-timer.vercel.app/)
 
 ### Dashboard
 ![Dashboard](public/OnAir-Dashboard.png)
